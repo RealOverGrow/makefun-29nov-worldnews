@@ -1,0 +1,11 @@
+{
+  "name": "makefun-29nov-worldnews",
+  "version": "1.0.0",
+  "description": "make.fun entry: sum up 29 November 2026 world news in one image",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "license": "MIT"
+}
